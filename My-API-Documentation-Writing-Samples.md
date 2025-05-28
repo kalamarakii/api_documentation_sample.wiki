@@ -25,8 +25,10 @@ What can one do using the Stripe API?
 
 As a developer using the Stripe API you can:
 -Create the balance on a credit card 
--Create Charges
--Create Disputes
--Create Events 
--Create Customers
--Create Files
+
+### Balance
+You can use the balance to find out whatis the amount on a credit card
+
+GET operation is possible only for this request
+End-point for this operation:
+`{{baseUrl}}/v1/balance`
