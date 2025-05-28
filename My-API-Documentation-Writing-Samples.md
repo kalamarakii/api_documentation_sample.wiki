@@ -33,7 +33,7 @@ You can use the balance to find out whatis the amount on a credit card
 End-point for this operation:
 `{{baseUrl}}/v1/balance`
 
-
+### Responses
 Responses will return standard codes.
 Response Code 200: OK
 `{`
@@ -72,3 +72,5 @@ Response Code 200: OK
         `]`
     `}`
 `}`
+### Parameters:
+`Parameter 1` - This is when you should use it. Optional/Mandatory. Do we have prefixed values.
