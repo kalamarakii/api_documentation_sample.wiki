@@ -15,15 +15,16 @@ give an example how it may look like: "Authorization: Bearer sk_test_51RTIpz4eDh
 
 ## Requests and Response of the Stripe API
 
-What at the requestes you can use...
-what canyou expect as a response...
+
+What are the requests you can use...
+What can you expect as a response...
 
 
 ## Functionality
 What can one do using the Stripe API?
 
 As a developer using the Stripe API you can:
--Create Balance 
+-Create the balance on a credit card 
 -Create Charges
 -Create Disputes
 -Create Events 
