@@ -32,3 +32,43 @@ You can use the balance to find out whatis the amount on a credit card
 `GET` operation is possible only for this request
 End-point for this operation:
 `{{baseUrl}}/v1/balance`
+
+
+Responses will return standard codes.
+Response Code 200: OK
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "czk",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "czk",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"refund_and_dispute_prefunding": {`
+        `"available": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "czk"`
+            `}`
+        `],`
+        `"pending": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "czk"`
+            `}`
+        `]`
+    `}`
+`}`
